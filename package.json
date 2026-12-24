@@ -1,6 +1,6 @@
 {
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=20.19.0"
   },
   "name": "wanderlust",
   "version": "1.0.0",
@@ -44,7 +44,8 @@
     "joi": "^18.3.2",
     "jspdf": "^4.2.1",
     "method-override": "^3.0.0",
-    "mongoose": "^8.24.10",
+    "mongodb": "~7.9.0",
+    "mongoose": "^9.13.6",
     "multer": "^2.5.0",
     "multer-storage-cloudinary": "^2.2.1",
     "node-cron": "^4.6.0",
